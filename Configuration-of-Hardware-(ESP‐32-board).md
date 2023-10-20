@@ -36,7 +36,9 @@ Before proceeding, please make ready the *Code*, and *VIEWRUserData* folders fro
     Mac: “System Setting” - “General” - “Internet sharing”. Users will not be able to connect to the Internet while using the software.
 
 4. Modify the MQTT configuration using the host intranet IP address. You can check this using ifconfig (Mac) or ipconfig (Windows) from the command line. The IP address should be in the format of 192.168.xx.xx.
+
     ‼️ In Windows, the hostname for the IP address we need is usually named “Wireless LAN adapter local Area Connection …” 
+
 5. Make sure the Wi-Fi connection is established before loading the *.ino* firmware file
 6. Load the firmware to the ESP32 board by clicking Upload () button 
 
