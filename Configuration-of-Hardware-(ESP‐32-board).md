@@ -22,9 +22,14 @@ Before proceeding, please make ready the *Code*, and *VIEWRUserData* folders fro
 
 2. Open *esp_code.ino* in the *Code* folder with the Arduino IDE
 3. Modify the Wi-Fi credentials in the *esp_code.ino* file
+
 | How wireless network is established | What credentials to use |
 | ----------- | ----------- |
 | If a common router is used | Use the SSID / password for the router |
-| If a hotspot is set up from Raspberry Pi
- (using `dnsmcq` and `hostapd` following [this](https://www.tomshardware.com/how-to/raspberry-pi-access-point) article) | Use the specified SSID / password set from the configuration step |
+| If a hotspot is set up from Raspberry Pi (using `dnsmcq` and `hostapd` following [this](https://www.tomshardware.com/how-to/raspberry-pi-access-point) article) | Use the specified SSID / password set from the configuration step |
 | If a personal hotspot is set up (using a Wi-Fi dongle, or creating from PC/phone) | Use the SSID and password for the hotspot |
+| ----------- | ----------- |
+    ‼️ How to create hotspots from PC
+    Windows: “Network & Internet settings” - “Mobile hotspot”. For newer models, users can still connect to the Internet while using the software.
+    Mac: “System Setting” - “General” - “Internet sharing”. Users will not be able to connect to the Internet while using the software.
+
