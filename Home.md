@@ -1,0 +1,1 @@
+Welcome to the wiki for Visual, In‐Expensive, Wireless Rheometer (VIEWR)! Here you will find details of the design, assembly, configuration and operation of *Visual, In-Expensive, Wireless Rheometer*, aka *VIEWR*. 
