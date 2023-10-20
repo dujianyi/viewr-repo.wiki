@@ -7,7 +7,6 @@ Prerequisite for Docker image
 - Capability to set up a personal hotspot (with internal WiFi or USB WiFi dongle)
 - 2GB free space
 
-**First-time configuration**
 1. Install Docker: https://www.docker.com/products/personal/
 2. Run Docker Desktop
     ‼️ For Windows users: If meeting the error of “Docker Desktop requires a newer WSL kernel version”, type
