@@ -20,3 +20,11 @@ Before proceeding, please make ready the *Code*, and *VIEWRUserData* folders fro
 
     ‼️ Please make sure you download the exact package as following, as there are many variants of this package.
 
+2. Open *esp_code.ino* in the *Code* folder with the Arduino IDE
+3. Modify the Wi-Fi credentials in the *esp_code.ino* file
+| How wireless network is established | What credentials to use |
+| ----------- | ----------- |
+| If a common router is used | Use the SSID / password for the router |
+| If a hotspot is set up from Raspberry Pi
+ (using `dnsmcq` and `hostapd` following [this](https://www.tomshardware.com/how-to/raspberry-pi-access-point) article) | Use the specified SSID / password set from the configuration step |
+| If a personal hotspot is set up (using a Wi-Fi dongle, or creating from PC/phone) | Use the SSID and password for the hotspot |
