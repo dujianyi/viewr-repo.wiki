@@ -2,10 +2,10 @@ Before proceeding, please make ready the *Code*, and *VIEWRUserData* folders fro
 
 Part 1: Configuration of Hardware (ESP-32 board)
 
-- Installation of Arduino IDE from [here](https://www.arduino.cc/en/software)
--- Install ESP32 boards manager by going to:
--- Open File () – Preferences (Windows) | Arduino – Settings (Mac)
--- Add the following URL to the “Additional boards manager”:
+1. Installation of Arduino IDE from [here](https://www.arduino.cc/en/software)
+- Install ESP32 boards manager by going to:
+- Open File () – Preferences (Windows) | Arduino – Settings (Mac)
+- Add the following URL to the “Additional boards manager”:
 ```
 https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 ```
