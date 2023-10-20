@@ -1,7 +1,7 @@
 Before proceeding, please make ready the *Code*, and *VIEWRUserData* folders from the repository.
 
 1. Installation of Arduino IDE from [here](https://www.arduino.cc/en/software)
-- Install ESP32 boards manager by going to:
+* Install ESP32 boards manager by going to:
  - Open File () – Preferences (Windows) | Arduino – Settings (Mac)
  - Add the following URL to the “Additional boards manager”:
 ```
@@ -14,7 +14,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 ‼️ If you cannot find the ESP32 option in the Broad list, go to Board Manager (Tools – Board:xxx – Board Manager) and search “esp32”, download the board manually (esp32 by Espressif Systems)
 
-2. Install SubPubClient
+* Install SubPubClient
 - Open Tools - Manage Libraries
 - Search PubSubClient and install
 
