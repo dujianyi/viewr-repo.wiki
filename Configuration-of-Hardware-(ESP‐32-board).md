@@ -28,8 +28,16 @@ Before proceeding, please make ready the *Code*, and *VIEWRUserData* folders fro
 | If a common router is used | Use the SSID / password for the router |
 | If a hotspot is set up from Raspberry Pi (using `dnsmcq` and `hostapd` following [this](https://www.tomshardware.com/how-to/raspberry-pi-access-point) article) | Use the specified SSID / password set from the configuration step |
 | If a personal hotspot is set up (using a Wi-Fi dongle, or creating from PC/phone) | Use the SSID and password for the hotspot |
-| ----------- | ----------- |
+
+
+
     ‼️ How to create hotspots from PC
     Windows: “Network & Internet settings” - “Mobile hotspot”. For newer models, users can still connect to the Internet while using the software.
     Mac: “System Setting” - “General” - “Internet sharing”. Users will not be able to connect to the Internet while using the software.
+
+4. Modify the MQTT configuration using the host intranet IP address. You can check this using ifconfig (Mac) or ipconfig (Windows) from the command line. The IP address should be in the format of 192.168.xx.xx.
+    ‼️ In Windows, the hostname for the IP address we need is usually named “Wireless LAN adapter local Area Connection …” 
+5. Make sure the Wi-Fi connection is established before loading the *.ino* firmware file
+6. Load the firmware to the ESP32 board by clicking Upload () button 
+
 
