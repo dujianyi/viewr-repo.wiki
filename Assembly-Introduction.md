@@ -1,5 +1,5 @@
 Step 1: Locate the *Base* part (right) with the open section facing up. The bottom is supposed to be mounted on a microscope stage.
-
+[[https://github.com/dujianyi/viewr-repo.wiki/figures/assem-1.png|alt=assem1]]
 Step 2: Assemble the *connectorBaseSyringe* with the base (left). Two screws/square nuts are needed to connect via the side slots (below).
 
 Step 3: Assemble two *pumpBase* parts to the *connectorBaseSyringe* (below). The top one is for installing the syringe pump, and the bottom *pumpBase* is optional, needed only to provide additional support for the syringe. 
